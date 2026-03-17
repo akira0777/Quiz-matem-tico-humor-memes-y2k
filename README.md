@@ -1,1 +1,1 @@
-# Quiz-matem-tico-humor-memes-y2k
+# Quiz-matema-tico-humor-memes-y2k
