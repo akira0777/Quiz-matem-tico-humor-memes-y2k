@@ -1,1 +1,1 @@
-# Quiz-matema-akira-humor-memes-y2k
+# Quiz-matematica-akira-humor-memes-y2k
